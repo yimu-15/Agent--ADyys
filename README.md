@@ -2,6 +2,10 @@
 
 [English](README.en.md)
 
+![ADyys Windows 桌面首页与 Android 手机首页合并封面](assets/adyys-cover.png)
+
+原图：[Windows 桌面首页](assets/windows-home.png) · [Android 手机首页](assets/android-home.png)
+
 ADyys 是一个面向 Windows 和 Android 的 AI 助手项目，围绕对话、模型切换、附件和图片任务设计。这个仓库收录项目展示与阶段记录。
 
 | 平台 | 当前状态 |

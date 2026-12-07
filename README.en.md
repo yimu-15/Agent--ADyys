@@ -2,6 +2,10 @@
 
 [简体中文](README.md)
 
+![ADyys showcase cover featuring the Windows and Android home screens](assets/adyys-cover.png)
+
+Original screenshots: [Windows home screen](assets/windows-home.png) · [Android home screen](assets/android-home.png)
+
 ADyys is an AI assistant project for Windows and Android, built around chat, model switching, attachments, and image tasks. This repository contains the public showcase and development status.
 
 | Platform | Current stage |
